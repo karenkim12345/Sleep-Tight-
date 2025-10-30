@@ -1,0 +1,43 @@
+[
+  {
+    "epaRegNo": "123456-789",
+    "productName": "Sample Bed Bug Spray",
+    "productStatus": "Active",
+    "productStatusDate": "2025-01-01",
+    "signalWord": "Caution",
+    "rupYn": "N",
+    "formulations": ["Liquid"],
+    "activeIngredients": [
+      {
+        "pcCode": "000000",
+        "activeIng": "Pyrethrin",
+        "casNumber": "8003-34-7",
+        "activeIngPercent": 0.5
+      }
+    ],
+    "sites": ["INDOOR RESIDENTIAL"],
+    "pests": ["BED BUGS"],
+    "pdfFiles": [
+      {
+        "pdfFile": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "pdfFileAcceptedDate": "2025-01-01"
+      }
+    ],
+    "companyInfo": {
+      "name": "Demo Company",
+      "contactPerson": "John Doe",
+      "phone": "123-456-7890",
+      "city": "Sample City",
+      "state": "SC"
+    },
+    "companyAgentInfo": {
+      "name": "Agent Smith",
+      "phone": "987-654-3210",
+      "city": "Agent City",
+      "state": "AC"
+    },
+    "altBrandNames": ["Sample Spray"],
+    "types": ["Insecticide"],
+    "epadistNo": null
+  }
+]
